@@ -1,0 +1,35 @@
+.header-container {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.header-title {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+
+/* subtitle */
+.header-subtitle {
+  font-size: 1.1rem;
+  opacity: 0.7;
+}
+
+/* DARK MODE */
+.dark .header-title {
+  color: #ffffff;
+}
+
+.dark .header-subtitle {
+  color: #cbd5f5;
+}
+
+/* LIGHT MODE */
+.light .header-title {
+  color: #0f172a;
+}
+
+.light .header-subtitle {
+  color: #475569;
+}

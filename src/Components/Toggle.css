@@ -1,0 +1,74 @@
+.toggle-card {
+  width: 420px;
+  margin: auto;
+  padding: 35px 30px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+  text-align: center;
+}
+
+/* icons */
+.toggle-icons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.icon.active {
+  background: linear-gradient(135deg, #7c3aed, #9333ea);
+  color: white;
+}
+
+.icon.inactive {
+  background: rgba(255, 255, 255, 0.08);
+  opacity: 0.5;
+}
+
+/* pill toggle */
+.toggle-pill {
+  position: relative;
+  height: 60px;
+  border-radius: 40px;
+  background: linear-gradient(135deg, #6366f1, #9333ea);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.pill-knob {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.pill-text {
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* status */
+.status-text {
+  font-size: 1rem;
+  opacity: 0.8;
+}
